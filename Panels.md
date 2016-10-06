@@ -1,5 +1,5 @@
 ---
-title: Hello, World!
+title: Panels
 ---
 #Panels
 Panel is a part of page that isolated logically and could be reused by other pages. Panel is defined in separate class only once and could be used anywhere in page. A good example of panel is site header or footer.
