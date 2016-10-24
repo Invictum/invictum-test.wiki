@@ -7,12 +7,12 @@ Use following steps to migration:
     <version>1.1</version>
 </dependency>
 ```
-Note: invictum-test-core is already included into invictum-test-junit and invictum-test-jbehave.
+Note: _invictum-test-core_ is already included into _invictum-test-junit_ and _invictum-test-jbehave_.
 2. Update properties.
 ```
 invictum.pages.package.name=com.nbty.hb.pages
 invictum.panels.package.name=com.nbty.hb.panels
 ...
 ```
-Note: all invictum framework properties should be prefixed with invictum.
+Note: all invictum framework properties should be prefixed with _invictum_ keyword.
 3. Update YAML files with locators extensions from .yaml to .yml
