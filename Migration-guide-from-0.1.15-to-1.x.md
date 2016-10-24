@@ -1,5 +1,4 @@
-Use following steps to migration:
-1. Update maven dependencies.
+### 1. Update maven dependencies.
 ```
 <dependency>
     <groupId>com.github.invictum</groupId>
@@ -8,11 +7,11 @@ Use following steps to migration:
 </dependency>
 ```
 Note: _invictum-test-core_ is already included into _invictum-test-junit_ and _invictum-test-jbehave_.
-2. Update properties.
+### 2. Update properties.
 ```
 invictum.pages.package.name=com.nbty.hb.pages
 invictum.panels.package.name=com.nbty.hb.panels
 ...
 ```
 Note: all invictum framework properties should be prefixed with _invictum_ keyword.
-3. Update YAML files with locators extensions from .yaml to .yml
+### 3. Update YAML files with locators extensions from .yaml to .yml
