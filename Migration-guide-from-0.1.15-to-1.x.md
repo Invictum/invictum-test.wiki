@@ -15,3 +15,8 @@ invictum.panels.package.name=com.nbty.hb.panels
 ```
 Note: all invictum framework properties should be prefixed with _invictum_ keyword.
 ### 3. Update YAML files with locators extensions from .yaml to .yml
+### 4. Set init strategy property
+```
+invictum.panel.init.strategy=com.github.invictum.panels.strategy.JqueryWaitStrategy
+```
+Note: default behaviour is changed, NoWaitStrategy is used by default.
