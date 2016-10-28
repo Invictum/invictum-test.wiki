@@ -1,6 +1,6 @@
 ## Contents
 1. [Introducing Invictum-test](https://github.com/Invictum/invictum-test/wiki/Introducing-Invictum-test)
-2. Getting started
+2. [Getting started](https://github.com/Invictum/invictum-test/wiki/Getting-started)
 3. Usage Guide
  1. [Panels implementation](https://github.com/Invictum/invictum-test/wiki/Panels)
  2. Split locators from page implementation
@@ -13,4 +13,4 @@
  3. Hybris module
  4. Allure module
 5. Properties list
-6. Migration guide
+6. [Migration guide](https://github.com/Invictum/invictum-test/wiki/Migration-guide)
