@@ -4,7 +4,7 @@ Welcome to the Invictum-Test wiki
 1. Introducing Invictum-test
 2. Getting started
 3. Basic Concepts
- 1. Panel implementation (element object pattern)
+ 1. [Panels implementation](https://github.com/Invictum/invictum-test/wiki/Panels)
  2. Split locators from page implementation
  3. Custom DTO 
  4. Fixtures
