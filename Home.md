@@ -12,5 +12,5 @@
  2. JBehave module
  3. Hybris module
  4. Allure module
-5. Properties list
+5. [Configuration](https://github.com/Invictum/invictum-test/wiki/Configuration)
 6. [Migration guide](https://github.com/Invictum/invictum-test/wiki/Migration-guide)
