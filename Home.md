@@ -1,5 +1,5 @@
 ## Contents
-1. [Introducing Invictum-test](https://github.com/Invictum/invictum-test/wiki/Home/_edit#introducing-invictum-test)
+1. [Introducing Invictum-test](https://github.com/Invictum/invictum-test/wiki/Introducing-Invictum-test)
 2. Getting started
 3. Usage Guide
  1. [Panels implementation](https://github.com/Invictum/invictum-test/wiki/Panels)
