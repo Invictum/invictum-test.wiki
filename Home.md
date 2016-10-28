@@ -1,1 +1,17 @@
-Welcome to the Unified Test Core (UTC) wiki
+Welcome to the Invictum-Test wiki
+
+## Contents
+1. Introducing Invictum-test
+2. Getting started
+3. Basic Concepts
+ 1. Panel implementation (element object pattern)
+ 2. Split locators from page implementation
+ 3. Custom DTO 
+ 4. Fixtures
+ 5. Web Tricks
+4. Modules
+ 1. JUnit module
+ 2. JBehave module
+ 3. Hybris module
+ 4. Allure module
+5. Properties list
