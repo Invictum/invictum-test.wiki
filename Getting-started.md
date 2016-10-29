@@ -1,5 +1,6 @@
 ## Archetype
-You can easy start new project with our scratches from archetype with next command: 
+You can easy start new project with our scratches from archetype.
+jUnit style project
 ```
-magic comand
+mvn archetype:generate -DarchetypeCatalog=https://oss.sonatype.org/content/groups/public/ -DarchetypeGroupId=com.github.invictum -DarchetypeArtifactId=invictum-junit-archetype -DarchetypeVersion=1.1
 ```
