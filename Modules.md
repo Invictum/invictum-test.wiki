@@ -49,7 +49,7 @@ public class DateApiTest {
 ## JBehave module
 
 ### Description
-Module which one provide possibility to execute JBehave test.
+Module which one provides possibility to execute JBehave test.
 ### Maven dependency
 ```
 <dependency>
