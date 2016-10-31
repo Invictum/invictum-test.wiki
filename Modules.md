@@ -9,7 +9,7 @@
 ## JUnit module
 
 ### Description
-Module which one provide possibility to execute JUnit test.
+Module which one provides possibility to execute JUnit test.
 ### Maven dependency
 ```
 <dependency>
