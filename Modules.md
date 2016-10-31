@@ -20,7 +20,7 @@ Module which one provides possibility to execute JUnit test.
 ```
 where `${invictum.version}` - required version
 ### Using
-For example let try to create some REST api test:
+For example, let's try to create some REST api test:
 * After dependencies are added to your project you can create class with a test.
 * Mark your class with tag `@RunWith(EnhancedSerenityRunner.class)`.
 * Make sure that you imported "com.github.invictum.EnhancedSerenityRunner" if you would like to use the latest features of our framework. 
