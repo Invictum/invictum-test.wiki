@@ -1,5 +1,5 @@
 * `invictum.locators.directory` - directory with all locators with resources folder as root, default value: "locators";
-* `invictum.default.url.key` - key from yaml file to extract default page url, default value: "default";
+* `invictum.default.url.key` - key from yml file to extract default page url, default value: "default";
 * `invictum.rest.schemas.directory` - directory with rest schemas for validation with resources folder as root, default value: "rest/schemas";
 * `invictum.pages.package.name` - package with pages implementation, will scan all project for default;
 * `invictum.panels.package.name` - package with panels implementation, will scan all project for default;
