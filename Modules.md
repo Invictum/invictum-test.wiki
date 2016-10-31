@@ -21,9 +21,9 @@ Module which one provides possibility to execute JUnit test.
 where `${invictum.version}` - required version
 ### Using
 For example let try to create some REST api test:
-* After adding dependencies to your project you can create class with test.
+* After dependencies are added to your project you can create class with a test.
 * Mark your class with tag `@RunWith(EnhancedSerenityRunner.class)`.
-* Make sure that you are import "com.github.invictum.EnhancedSerenityRunner" if you would like use latest features of our framework. 
+* Make sure that you imported "com.github.invictum.EnhancedSerenityRunner" if you would like to use the latest features of our framework. 
 ```
 @RunWith(EnhancedSerenityRunner.class)
 @WithTagValuesOf("area:api")
@@ -60,7 +60,7 @@ Module which one provides possibility to execute JBehave test.
 ```
 where `${invictum.version}` - required version
 ### Using:
-* For beginning create .story file with step-by-step test implementation:
+* At first, create .story file with step-by-step test implementation:
 ```
 Scenario: Perform search on wiki
 Meta: @setCookieExample myCookie
