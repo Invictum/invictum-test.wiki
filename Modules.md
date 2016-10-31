@@ -68,7 +68,7 @@ Given user is on 'Main' page
 When search for 'xml'
 Then 'XML' title is present in search results
 ```
-* Implement class with definitions for each step, for example
+* Implement class with definitions for each step, for example:
 ```
     @Steps
     SearchSteps searchSteps;
