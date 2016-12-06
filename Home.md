@@ -4,9 +4,12 @@
 3. Usage Guide
  1. [Panels implementation](https://github.com/Invictum/invictum-test/wiki/Panels)
  2. Split locators from page implementation
- 3. Custom DTO 
- 4. Fixtures
- 5. Web Tricks
+ 3. Locators explanation
+ 4. Custom DTO 
+ 5. Fixtures
+ 6. Web Tricks
+ 7. URL overriding
+ 8. Test data injections (jUnit only)
 4. [Modules](https://github.com/Invictum/invictum-test/wiki/Modules)
  1. [JUnit module](https://github.com/Invictum/invictum-test/wiki/Modules#junit-module)
  2. [JBehave module](https://github.com/Invictum/invictum-test/wiki/Modules#jbehave-module)
