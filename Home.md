@@ -17,3 +17,4 @@
  4. Allure module
 5. [Configuration](https://github.com/Invictum/invictum-test/wiki/Configuration)
 6. [Migration guide](https://github.com/Invictum/invictum-test/wiki/Migration-guide)
+7. [Invictum vs Serenity versions](https://github.com/Invictum/invictum-test/wiki/Versions)
