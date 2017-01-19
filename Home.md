@@ -6,7 +6,7 @@
  2. Split locators from page implementation
  3. Locators explanation
  4. Custom DTO 
- 5. Fixtures
+ 5. [Fixtures](https://github.com/Invictum/invictum-test/wiki/Fixtures)
  6. [Tricks](https://github.com/Invictum/invictum-test/wiki/Tricks)
  7. URL overriding
  8. Test data injections (jUnit only)
