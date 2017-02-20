@@ -4,7 +4,7 @@
 3. Usage Guide
  1. [Panels implementation](https://github.com/Invictum/invictum-test/wiki/Panels)
  2. Split locators from page implementation
- 3. Locators explanation
+ 3. [Locators explanation](https://github.com/Invictum/invictum-test/wiki/Locators-explanation)
  4. Custom DTO 
  5. [Fixtures](https://github.com/Invictum/invictum-test/wiki/Fixtures)
  6. [Tricks](https://github.com/Invictum/invictum-test/wiki/Tricks)
