@@ -8,7 +8,7 @@
  4. Custom DTO 
  5. [Fixtures](https://github.com/Invictum/invictum-test/wiki/Fixtures)
  6. [Tricks](https://github.com/Invictum/invictum-test/wiki/Tricks)
- 7. URL overriding
+ 7. [URL overriding](https://github.com/Invictum/invictum-test/wiki/URL-overriding)
  8. Test data injections (jUnit only)
  9. Soft Assertions
 4. [Modules](https://github.com/Invictum/invictum-test/wiki/Modules)
