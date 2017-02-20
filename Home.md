@@ -10,6 +10,7 @@
  6. [Tricks](https://github.com/Invictum/invictum-test/wiki/Tricks)
  7. URL overriding
  8. Test data injections (jUnit only)
+ 9. Soft Assertions
 4. [Modules](https://github.com/Invictum/invictum-test/wiki/Modules)
  1. [JUnit module](https://github.com/Invictum/invictum-test/wiki/Modules#junit-module)
  2. [JBehave module](https://github.com/Invictum/invictum-test/wiki/Modules#jbehave-module)
