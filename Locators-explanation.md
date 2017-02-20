@@ -20,6 +20,7 @@ It is possible to specify locator type explicitly, for now only one additional t
 some.element: "jquery = .leaflet-control-container:visible"
 ```
 Described example is an equivalent of _$('.leaflet-control-container:visible')_ command in browser console. jQuery selectors allow to handle modern UI with a lot of the same element that differs only by CSS attribute.
+
 Mind that jQuery lib will be injected into page even if not present on Page by default (thanks God to Serenity).
 
 ##Locator parametrization
