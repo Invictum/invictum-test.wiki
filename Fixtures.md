@@ -1,10 +1,12 @@
----
-title: Fixtures
----
-# Fixtures
-Fixture is a condition that should be applied to the system before test and optionally reverted after test. Let's imagine there is an auto test covers following scenario: work with my account for some customer. In case of regular approach UI test should register a new customer and then do some stuff related to account management. But in this case specified auto test become more fragile, if registration fail account management logic become undefined. Actually there is no significant difference between a way of how to register customer, because main goal of auto test is to verify account management. So ability to create customer in non regular and fast way is an excellent candidate for fixture (e. g. registration via REST API or even record creation directly in database).
+Fixtures
+====
 
-## Using fixtures in jUnit
+Fixture is a condition that should be applied to the system before test and optionally reverted after test.
+
+Let's imagine there is an auto test covers following scenario: work with my account for some customer. In case of regular approach UI test should register a new customer and then do some stuff related to account management. But in this case specified auto test become more fragile, if registration fail account management logic become undefined. Actually there is no significant difference between a way of how to register customer, because main goal of auto test is to verify account management. So ability to create customer in non regular and fast way is an excellent candidate for fixture (e. g. registration via REST API or even record creation directly in database).
+
+Using fixtures in jUnit
+---
 Using fixtures is a quite simple, just annotate test method with _@Fixture_ and specify fixture class:
 ```
 ...
@@ -54,7 +56,7 @@ Then ...
 ```
 
 ## Fixture creation example
-Let's implement a fixture that creates customer record with given email in database before test and remove it before test.
+Let's implement a fixture that creates customer record with given email in database before test and remove it after test.
 
 ```
 public class RegisterCustomer extends AbstractFixture {
