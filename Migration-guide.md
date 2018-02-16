@@ -1,4 +1,5 @@
-## Migration guide from 0.1.15 to 1.x
+Migration guide from 0.1.15 to 1.x
+====
 ### 1. Update maven dependencies.
 ```
 <dependency>
@@ -10,8 +11,8 @@
 Note: _invictum-test-core_ is already included into _invictum-test-junit_ and _invictum-test-jbehave_.
 ### 2. Update properties.
 ```
-invictum.pages.package.name=com.nbty.hb.pages
-invictum.panels.package.name=com.nbty.hb.panels
+invictum.pages.package.name=com.example.pages
+invictum.panels.package.name=com.example.panels
 ...
 ```
 Note: all invictum framework properties should be prefixed with _invictum_ keyword.
